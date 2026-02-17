@@ -1,0 +1,14 @@
+# Binary
+/hardenmyclaw
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Claude local settings
+.claude/
